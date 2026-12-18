@@ -1,0 +1,11 @@
+early_stop_epochs = 8
+pretrained_model_path = 'model/model.pth'
+output_image_save_path = 'images/0/'
+main_image_path = 'images/0/4.jpg'
+secondary_image_path = 'images/0/123.jpg'
+
+image_target_size = 512
+device = 'cuda'
+lr = 1e-4
+scheduler_T_max = 4
+new_model_weight_save_path = 'model/new_model.pth'
